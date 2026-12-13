@@ -1,0 +1,65 @@
+{
+  "admin_user": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "123456",
+      "nickname": "管理员",
+      "status": 1
+    }
+  ],
+  "feiwu_category": [
+    {
+      "id": 1,
+      "name": "传统技艺",
+      "sort": 1
+    },
+    {
+      "id": 2,
+      "name": "传统美术",
+      "sort": 2
+    }
+  ],
+  "feiwu_item": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "潍坊风筝制作技艺",
+      "region": "山东潍坊",
+      "inheritor": "张效东",
+      "brief_intro": "潍坊风筝是国家级非物质文化遗产，以扎、糊、绘、放四大工艺著称，造型生动，寓意吉祥。",
+      "content": "潍坊风筝历史悠久，明代已在民间流行，清代逐渐兴盛。传统风筝制作包括扎架子、糊纸面、绘花彩、放风筝四个主要环节。扎架子要求骨架轻而坚固，糊纸面讲究平整贴合，绘花彩注重纹样美观，放风筝则依赖风力与技巧。潍坊风筝题材丰富，常见花鸟、瑞兽、人物故事等，既具有娱乐性，也承载祈福纳祥的民俗文化内涵。",
+      "sort": 1
+    },
+    {
+      "id": 2,
+      "category_id": 2,
+      "name": "苏绣",
+      "region": "江苏苏州",
+      "inheritor": "姚建萍",
+      "brief_intro": "苏绣是中国四大名绣之一，以苏州为中心，针法细腻，图案秀丽，具有鲜明的江南地域特色。",
+      "content": "苏绣历史超过两千年，早在宋代已形成较高工艺水平，明清时期发展尤为繁荣。苏绣以丝线在丝绸上刺绣，针法丰富，常用针法包括平针、套针、打籽针等。题材多为花鸟、山水、人物，画面细腻雅致，色彩柔和。苏绣不仅是实用装饰艺术，也体现江南地区的审美情趣和匠人精神，2006年被列入国家级非物质文化遗产名录。",
+      "sort": 2
+    }
+  ],
+  "feiwu_image": [
+    {
+      "id": 1,
+      "feiwu_id": 1,
+      "image_url": "/public/img/weifang_kite.jpg",
+      "sort": 1
+    },
+    {
+      "id": 2,
+      "feiwu_id": 2,
+      "image_url": "/public/img/suxiu.jpg",
+      "sort": 1
+    }
+  ],
+  "maxId": {
+    "admin_user": 1,
+    "feiwu_category": 2,
+    "feiwu_item": 3,
+    "feiwu_image": 3
+  }
+}
